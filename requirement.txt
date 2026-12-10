@@ -1,13 +1,10 @@
 pandas
-pathlib
 numpy
 joblib
 PyYAML
 seaborn
-Scikit-learn
+scikit-learn
 streamlit
 streamlit-authenticator
 streamlit-lottie
 matplotlib
-json
-jupyter
