@@ -8,7 +8,5 @@ streamlit
 streamlit-authenticator
 streamlit-lottie
 joblib
-authenticator
 matplotlib
-bcrypt
 json
