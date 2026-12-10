@@ -1,0 +1,12 @@
+cookie:
+  expiry_days: 0
+  key: performance_predictor_change_this_secret
+  name: SPPML
+credentials:
+  usernames:
+    karan:
+      name: Karan Sah
+      password: $2b$12$3TU.6ONoutTmuWFMHKr5b.fTwOWyUd5c0Mu.aG0bLhbTCzE.o1g6S
+    monu:
+      name: Monu Jaiswal
+      password: $2b$12$CEGF98XzIAK5r/M.YKqhhOVliL1GN2z3Z6rne2y9UFYWZiv1Qsgrq
