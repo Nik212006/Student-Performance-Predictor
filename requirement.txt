@@ -10,3 +10,4 @@ streamlit-authenticator
 streamlit-lottie
 matplotlib
 json
+jupyter
